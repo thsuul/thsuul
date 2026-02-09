@@ -1,16 +1,23 @@
 ## Hi, I'm Amina 👋
 
-I’m interested in data analytics, logical problem-solving, and working with complex information.
-I enjoy turning data into insights and building practical projects along the way.
+I’m interested in data analytics and analytical problem-solving.
+Currently working with data analysis tools and building practical projects.
 
-🔭 Currently working on:
-- Python-based data analysis projects
-- Improving SQL for analytics
-- Exploring real-world datasets
+🔭 Currently focused on:
+- Data analysis with Python (pandas, NumPy)
+- Data visualization (matplotlib, seaborn)
+- SQL for analytics and databases
+
+🌱 Interested in:
+- Data Science
+- Machine Learning
+- Artificial Intelligence
+- Bioinformatics-related applications
 
 🛠 Tech stack:
-- Python (pandas, numpy)
-- SQL
+- Python (pandas, NumPy, matplotlib, seaborn)
+- SQL (in progress)
+- Web basics: HTML, CSS, JavaScript
 - Git & GitHub
 
 📫 How to reach me:
